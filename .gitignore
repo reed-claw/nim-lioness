@@ -1,0 +1,13 @@
+# Nim build artifacts
+nimcache/
+*.exe
+*.out
+*.nims.bak
+
+# nimble
+.nimble/
+pkgs/
+pkgs2/
+
+# compiled test binaries
+tests/test_lioness
